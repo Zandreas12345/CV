@@ -24,7 +24,7 @@ I'm Andrew Ziakas and I am just a student at DIT UoI (Arta). I prefer the precis
   
   1.**Networking  :** Basic Routing & Switching.
   
-  2.**Databases   :** Junior Analyst, SQL Design, Entity-Relationship Diagrams & Safety Policies.
+  2.**Databases   :** Junior Analyst, Entry level SQL Design-Entity-Relationship Diagrams & Safety Policies.
   
   3.**Programming :** Familiar with C, C++, and Python.
 
